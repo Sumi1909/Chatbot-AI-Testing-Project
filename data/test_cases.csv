@@ -1,0 +1,13 @@
+priority,affected_users,is_crash,severity
+3,1000,1,High
+3,500,1,High
+3,800,1,High
+1,2000,1,High
+2,1500,1,High
+3,100,0,Low
+1,50,0,Low
+2,200,0,Low
+1,30,0,Low
+2,80,0,Low
+3,20,0,Low
+1,10,0,Low
